@@ -1,0 +1,40 @@
+# Python compiled files - these are auto-generated garbage, not source code
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Your actual .env file with real passwords - NEVER commit this
+.env
+
+# Python virtual environments - huge folders, not needed in Git
+.venv/
+*.egg
+
+# Node.js dependencies - also huge, auto-generated
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Data files - too large and change constantly
+ml/data/raw/
+ml/data/processed/
+*.csv
+*.parquet
+
+# Trained ML models - large binary files
+*.pkl
+*.joblib
+*.h5
+mlruns/
+
+# Docker override files
+*.override.yml
+
+# Code editor settings
+.vscode/
+.idea/
+*.swp
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
